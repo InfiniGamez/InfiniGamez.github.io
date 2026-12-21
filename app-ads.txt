@@ -1,0 +1,5 @@
+# app-ads.txt for Infini Gamez
+# Google AdMob (replace with your publisher ID from AdMob > Settings > Account information)
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+# Mediation partner lines are added here as each network account is created.
